@@ -165,7 +165,7 @@ def _default_whisper_model(backend: str) -> str:
 @dataclass(frozen=True)
 class Settings:
     chunk_model: str = "gpt-4o-mini"
-    final_model: str = "gpt-5-mini"
+    final_model: str = "gpt-5.4-mini"
     # None = auto-pick YouTube *-orig captions (e.g. ru-orig, en-orig)
     sub_lang: str | None = None
     chunk_chars: int = 9000
